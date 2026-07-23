@@ -1,0 +1,11 @@
+nom_departement,effectif_actif,salaire_moyen,salaire_min,salaire_max
+Direction Générale,112,3099.0,811,4980
+Finance,126,3096.0,915,4935
+Service Client,123,3046.0,871,4938
+Juridique,141,2985.0,875,4988
+Informatique,141,2963.0,802,4999
+Ventes,144,2929.0,818,4980
+Ressources Humaines,151,2884.0,926,4982
+Data & Analytics,134,2740.0,834,4998
+Opérations,129,2738.0,816,4931
+Marketing,135,2725.0,818,4906

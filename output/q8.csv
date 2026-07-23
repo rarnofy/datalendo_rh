@@ -1,0 +1,11 @@
+id_employe,nom,prenom,nom_departement,score_moyen
+1427,Nom_1427,Prenom_1427,Finance,58.3
+966,Nom_966,Prenom_966,Service Client,59.8
+689,Nom_689,Prenom_689,Direction Générale,60.8
+1445,Nom_1445,Prenom_1445,Ventes,61.3
+95,Nom_95,Prenom_95,Data & Analytics,62.0
+389,Nom_389,Prenom_389,Informatique,62.2
+100,Nom_100,Prenom_100,Informatique,62.3
+1141,Nom_1141,Prenom_1141,Direction Générale,62.4
+582,Nom_582,Prenom_582,Informatique,62.5
+1171,Nom_1171,Prenom_1171,Juridique,62.8

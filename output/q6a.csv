@@ -1,0 +1,121 @@
+nom_departement,trimestre,score_moyen_trimestre
+Finance,2022-01-01,76.2
+Direction Générale,2022-01-01,75.6
+Juridique,2022-01-01,75.5
+Informatique,2022-01-01,75.3
+Marketing,2022-01-01,73.6
+Service Client,2022-01-01,73.3
+Data & Analytics,2022-01-01,72.8
+Ventes,2022-01-01,72.7
+Opérations,2022-01-01,72.3
+Ressources Humaines,2022-01-01,72.1
+Data & Analytics,2022-04-01,75.5
+Informatique,2022-04-01,75.5
+Ventes,2022-04-01,75.4
+Service Client,2022-04-01,74.9
+Ressources Humaines,2022-04-01,74.4
+Juridique,2022-04-01,74.3
+Direction Générale,2022-04-01,74.1
+Marketing,2022-04-01,74.0
+Finance,2022-04-01,73.7
+Opérations,2022-04-01,73.3
+Ressources Humaines,2022-07-01,75.9
+Opérations,2022-07-01,75.7
+Ventes,2022-07-01,75.4
+Data & Analytics,2022-07-01,75.1
+Finance,2022-07-01,74.7
+Service Client,2022-07-01,74.6
+Juridique,2022-07-01,74.2
+Marketing,2022-07-01,73.7
+Informatique,2022-07-01,73.6
+Direction Générale,2022-07-01,73.1
+Finance,2022-10-01,76.4
+Data & Analytics,2022-10-01,76.1
+Opérations,2022-10-01,75.3
+Ressources Humaines,2022-10-01,75.3
+Informatique,2022-10-01,75.0
+Service Client,2022-10-01,74.7
+Juridique,2022-10-01,74.1
+Ventes,2022-10-01,73.0
+Marketing,2022-10-01,72.8
+Direction Générale,2022-10-01,72.7
+Finance,2023-01-01,76.4
+Opérations,2023-01-01,75.4
+Informatique,2023-01-01,75.3
+Ventes,2023-01-01,74.9
+Service Client,2023-01-01,74.5
+Data & Analytics,2023-01-01,74.2
+Juridique,2023-01-01,74.0
+Marketing,2023-01-01,73.3
+Ressources Humaines,2023-01-01,72.6
+Direction Générale,2023-01-01,72.3
+Marketing,2023-04-01,75.3
+Finance,2023-04-01,74.3
+Service Client,2023-04-01,74.1
+Direction Générale,2023-04-01,73.9
+Juridique,2023-04-01,73.6
+Opérations,2023-04-01,73.6
+Informatique,2023-04-01,73.4
+Ressources Humaines,2023-04-01,73.1
+Data & Analytics,2023-04-01,73.0
+Ventes,2023-04-01,72.4
+Service Client,2023-07-01,76.3
+Data & Analytics,2023-07-01,76.0
+Opérations,2023-07-01,76.0
+Direction Générale,2023-07-01,75.2
+Ventes,2023-07-01,74.9
+Juridique,2023-07-01,74.3
+Ressources Humaines,2023-07-01,74.0
+Finance,2023-07-01,73.2
+Informatique,2023-07-01,72.3
+Marketing,2023-07-01,71.3
+Informatique,2023-10-01,76.1
+Finance,2023-10-01,75.6
+Ressources Humaines,2023-10-01,75.4
+Service Client,2023-10-01,75.4
+Juridique,2023-10-01,75.3
+Opérations,2023-10-01,75.2
+Direction Générale,2023-10-01,75.1
+Ventes,2023-10-01,74.7
+Data & Analytics,2023-10-01,74.6
+Marketing,2023-10-01,72.4
+Marketing,2024-01-01,77.1
+Ressources Humaines,2024-01-01,76.4
+Service Client,2024-01-01,76.0
+Direction Générale,2024-01-01,75.6
+Juridique,2024-01-01,75.6
+Opérations,2024-01-01,74.7
+Ventes,2024-01-01,74.6
+Data & Analytics,2024-01-01,73.9
+Finance,2024-01-01,73.2
+Informatique,2024-01-01,71.6
+Opérations,2024-04-01,76.4
+Informatique,2024-04-01,75.3
+Ressources Humaines,2024-04-01,74.9
+Finance,2024-04-01,74.8
+Marketing,2024-04-01,74.1
+Data & Analytics,2024-04-01,73.8
+Direction Générale,2024-04-01,73.5
+Ventes,2024-04-01,73.3
+Juridique,2024-04-01,73.1
+Service Client,2024-04-01,72.8
+Data & Analytics,2024-07-01,76.6
+Opérations,2024-07-01,76.0
+Ressources Humaines,2024-07-01,75.9
+Service Client,2024-07-01,75.7
+Finance,2024-07-01,75.3
+Direction Générale,2024-07-01,74.3
+Juridique,2024-07-01,74.3
+Informatique,2024-07-01,74.1
+Marketing,2024-07-01,73.3
+Ventes,2024-07-01,72.9
+Ventes,2024-10-01,76.1
+Service Client,2024-10-01,75.4
+Opérations,2024-10-01,74.8
+Data & Analytics,2024-10-01,74.7
+Direction Générale,2024-10-01,74.7
+Informatique,2024-10-01,74.7
+Marketing,2024-10-01,74.4
+Finance,2024-10-01,74.2
+Juridique,2024-10-01,73.7
+Ressources Humaines,2024-10-01,73.7
